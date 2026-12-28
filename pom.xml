@@ -70,32 +70,32 @@
         <!-- Minimum supported Maven: the oldest version shipped by the last two Ubuntu LTS releases (24.04: 3.8.7, 26.04: 3.9.12). The plugin compiles against it and declares it in <prerequisites>. -->
         <maven-api.version>3.8.7</maven-api.version>
         <!-- The resolver and plexus-utils that Maven ${maven-api.version} brings -->
-        <maven-resolver.version>1.6.3</maven-resolver.version>
-        <plexus-utils.version>3.3.1</plexus-utils.version>
+        <maven-resolver.version>2.0.27</maven-resolver.version>
+        <plexus-utils.version>4.3.0</plexus-utils.version>
         <maven-plugin-tools.version>3.16.0</maven-plugin-tools.version>
 
         <!-- DECLARED DEPENDENCIES: artifacts this project depends on directly, or the BOMs that manage them -->
-        <cyclonedx-core-java.version>13.4.0</cyclonedx-core-java.version>
+        <cyclonedx-core-java.version>13.5.0</cyclonedx-core-java.version>
         <java-spdx-library.version>2.0.5</java-spdx-library.version>
         <!-- The model that java-spdx-library ${java-spdx-library.version} brings -->
         <spdx-java-model.version>1.0.5</spdx-java-model.version>
         <packageurl-java.version>1.5.0</packageurl-java.version>
         <commons-compress.version>1.28.0</commons-compress.version>
-        <commons-io.version>2.20.0</commons-io.version>
-        <jackson.version>2.22.4</jackson.version>
+        <commons-io.version>2.22.0</commons-io.version>
+        <jackson.version>2.23.1</jackson.version>
         <junit.version>6.1.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <slf4j.version>2.0.20</slf4j.version>
 
         <!-- CONFLICT PINS: never declared, managed only to force one version where the graph disagrees (reasons in dependencyManagement) -->
-        <commons-lang3.version>3.20.0</commons-lang3.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
 
         <!-- BUILD PLUGINS -->
         <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
-        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
         <maven-install-plugin.version>3.2.0</maven-install-plugin.version>
         <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
@@ -109,7 +109,7 @@
         <!-- 1.9.0 requires Maven 3.9; stay on 1.8.x while maven-api.version is below that. .github/dependabot.yml holds it back too: remove that ignore when this one goes -->
         <flatten-maven-plugin.version>1.8.0</flatten-maven-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
-        <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+        <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
         <maven-invoker-plugin.version>3.10.1</maven-invoker-plugin.version>
 
         <!-- INTEGRATION TESTS: plugins the projects in src/it build with -->
